@@ -21,7 +21,6 @@ Outside of code, I'm always learning something new — whether it's a new tool, 
 - 🍃 **MongoDB specialist** — CRUD, Aggregation Pipelines, Query Optimization, Database Design
 - ⚡ **n8n automation builder** — API integrations, webhook workflows, AI-powered pipelines
 - 🤖 Built **AI Workflow Automation** reducing manual ops using n8n + MongoDB
-- 📋 Built a **Task Management System** in Python backed by MongoDB
 - 💼 Actively seeking roles in **Software Development · Automation Engineering · IT**
 
 ---
